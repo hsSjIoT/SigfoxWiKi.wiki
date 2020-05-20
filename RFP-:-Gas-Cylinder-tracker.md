@@ -12,12 +12,9 @@
 		
 ## 1-3. FCST		
   * 1M@y2011~2022	
-
-
-| __Animals__ | __Sports__ | __Fruits__ |
-|-------------|------------|------------|
-| Cat         | Soccer     | Apple      |
-| Dog         | Basketball | Orange     |
+| __ Project__|__FCST per year__|__FCST per project__|
+|-------------|-----------------|--------------------|
+|PJT1         |1M               |5M                  |
 	
 		
 ## 1-4. 기술 요구사항		
