@@ -20,7 +20,7 @@
 		
 ## 1-4. 기술 요구사항		
 ### 1) Key functions	
-|__#__|__Sigfox__|__BLE__|__WiFi__|__NFC__|__Accelerometer__|__GPS|요청 가격(usd)__
+|__#__|__Sigfox__|__BLE__|__WiFi__|__NFC__|__Accelerometer__|__GPS|요청 가격(usd)__|
 |1|O|O||O|O||6|
 |2|O|O|O|O|O||8|
 |3|O|O|O|O|O|O|10|
