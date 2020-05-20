@@ -13,3 +13,4 @@
 
 ## WiKi 문서 작성
 각 부서별, 이슈별 페이지를 생성하여 작성한다.
+![New page](https://github.com/hsSjIoT/SigfoxWiKi/blob/master/git_newpage.png)
