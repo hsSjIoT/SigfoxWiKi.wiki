@@ -1,19 +1,19 @@
-1. Project overview		
-1-1. 고객사		
-  * 회사명 :	Tranter - IT	
-  * 소재지 :	나이지리아	
+# 1. Project overview		
+## 1-1. 고객사		
+  * 회사명 : Tranter - IT	
+  * 소재지 : 나이지리아	
   * 1990년 Tranter Group 설립		
   * 2004년 Tranter IT 설립 (Tranter Group 의 IT Unit으로부터 분사)		
   * 직원 300명 이상(엔지니어 250명 이상)		
 		
-1-2. 제품		
+## 1-2. 제품		
   * Asset tracker - Gas cylinder tracker		
   * Gas cylinder 의 Supply chain 관리 및 도난 방지		
 		
-1-3. FCST		
+## 1-3. FCST		
   * 1M@y2011~2022		
 		
-1-4. 기술 요구사항		
+## 1-4. 기술 요구사항		
   1) Connectivities : Wi-Fi 또는 BLE를 이용한 위치 정보 획득(Non-GPS)		
     (1) Sigfox + Wi-Fi		. 
     (2) Sigfox + BLE		
