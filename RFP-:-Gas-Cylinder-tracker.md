@@ -19,26 +19,23 @@
 |__Total__    |__3M__           |__8M__              |	
 		
 ## 1-4. 기술 요구사항		
-### 1) Key functions	
+### 1) 주요 요구사양 및 요청 가격
 |__#__|__Sigfox__|__BLE__|__WiFi__|__NFC__|__Accelerometer__|__GPS__|__요청 가격(usd)__|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |1|O|O||O|O||6||
 |2|O|O|O|O|O||8||
 |3|O|O|O|O|O|O|10||
-
-
+※ 최초, (1) Sigfox + WiFi + Acc 또는 (2) Sigfox + BLE + Acc 이었음.
 ### 2) Sigfox RC		
-    . RC1 (아프리카 - 나이지리아)		
-    . 배터리 수명 : 5년		
-    → Max. TX 2/day 및 움직임 감지시 동작 조건		
+* RC1 (아프리카 - 나이지리아)		
+* 배터리 수명 : 5년		
+  * Max. TX 2/day 및 움직임 감지시 동작 조건		
 ### 3) 기구 사양		
     (1) 형상, 사이즈 및 부착 방법 논의 중(TBD)		
     (2) ATEX 인증 획득 Class1 / Division2		
-    (3) 방수방진 IP67		
+    (3) 방수방진 IP67	
+[ATEX class 1,division2](https://github.com/hsSjIoT/SigfoxWiKi/blob/master/atex_class1_div2.PNG)	
     (4) 위치 정확도 10/100m in Cities, 100/500m in rural		
     (5) Temper proof		
-		
-## 1-5. 요청 가격		
-  * $10 이하 (협의 필요)		
 		
 ## 1-6. 장착 대상 Asset (Gas cylinder)	
