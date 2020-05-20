@@ -11,7 +11,7 @@
 * Gas cylinder 의 Supply chain 관리 및 도난 방지		
 		
 ## 1-3. FCST		
-| __ Project__|__FCST per year__|__FCST per project__|
+|__ Project__|__FCST per year__|__FCST per project__|
 |-------------|-----------------|--------------------|
 |PJT1         |1M               |5M                  |
 |PJT2         |1M               |1M                  |
@@ -21,7 +21,6 @@
 ## 1-4. 기술 요구사항		
 ### 1) Key functions	
 |__#__|__Sigfox__|__BLE__|__WiFi__|__NFC__|__Accelerometer__|__GPS__|__요청 가격(usd)__|
-|-----|-----|-----|-----|-----|-----|-----|-----|
 |1|O|O||O|O||6||
 |2|O|O|O|O|O||8||
 |3|O|O|O|O|O|O|10||
