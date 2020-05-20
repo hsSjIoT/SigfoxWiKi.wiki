@@ -1,7 +1,7 @@
 # 1. Project overview		
 ## 1-1. 고객사		
 * 회사명 : [Tranter - IT](https://www.tranter-it.com/)
-* 소재지 : 나이지리아	
+* 소재지 : [나이지리아](https://www.google.co.kr/maps/place/Tranter+IT+Infrastructure+Services+Limited/@6.5600894,3.361512,17z/data=!3m1!4b1!4m5!3m4!1s0x103b8d8c53d4a53f:0x36a10ef9b5cf5aef!8m2!3d6.5600841!4d3.3637007?hl=ko)
 * 1990년 Tranter Group 설립		
 * 2004년 Tranter IT 설립 (Tranter Group 의 IT Unit으로부터 분사)		
 * 직원 300명 이상(엔지니어 250명 이상)		
