@@ -1,6 +1,6 @@
 # 1. Project overview		
 ## 1-1. 고객사		
-* 회사명 : Tranter - IT	
+* 회사명 : [Tranter - IT](https://www.tranter-it.com/)
 * 소재지 : 나이지리아	
 * 1990년 Tranter Group 설립		
 * 2004년 Tranter IT 설립 (Tranter Group 의 IT Unit으로부터 분사)		
