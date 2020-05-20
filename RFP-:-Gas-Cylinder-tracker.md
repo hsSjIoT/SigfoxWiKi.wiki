@@ -10,7 +10,7 @@
 * Asset tracker - Gas cylinder tracker		
 * Gas cylinder 의 Supply chain 관리 및 도난 방지		
 		
-## 1-3. FCST		
+## 1-3. FCST (2020-05-20)		
 |__Project__|__FCST per year__|__FCST per project__|
 |-------------|-----------------|--------------------|
 |PJT1         |1M               |5M                  |
@@ -19,7 +19,7 @@
 |__Total__    |__3M__           |__8M__              |	
 		
 ## 1-4. 기술 요구사항		
-### 1) 주요 요구사양 및 요청 가격
+### 1) 주요 요구사양 및 요청 가격 (2020-05-20)
 |__#__|__Sigfox__|__BLE__|__WiFi__|__NFC__|__Accelerometer__|__GPS__|__요청 가격(usd)__|
 |-----|-----|-----|-----|-----|-----|-----|-----|
 |1|O|O||O|O||6||
