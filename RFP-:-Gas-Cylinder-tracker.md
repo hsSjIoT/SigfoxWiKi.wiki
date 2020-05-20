@@ -11,8 +11,6 @@
 * Gas cylinder 의 Supply chain 관리 및 도난 방지		
 		
 ## 1-3. FCST		
-  * 1M@y2011~2022	
-
 | __ Project__|__FCST per year__|__FCST per project__|
 |-------------|-----------------|--------------------|
 |PJT1         |1M               |5M                  |
