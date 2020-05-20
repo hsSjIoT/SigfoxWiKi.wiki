@@ -13,12 +13,12 @@
 ## 1-3. FCST		
   * 1M@y2011~2022	
 
-/***
+
 | __Animals__ | __Sports__ | __Fruits__ |
 |-------------|------------|------------|
 | Cat         | Soccer     | Apple      |
 | Dog         | Basketball | Orange     |
-***/	
+	
 		
 ## 1-4. 기술 요구사항		
   1) Connectivities : Wi-Fi 또는 BLE를 이용한 위치 정보 획득(Non-GPS)		
