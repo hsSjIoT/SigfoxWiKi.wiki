@@ -4,6 +4,7 @@
 * [영업팀](https://github.com/hsSjIoT/SalesTeam)
 * [디바이스팀](https://github.com/hsSjIoT/DeviceTeam)
 * [기획마케팅](https://github.com/hsSjIoT/MarketingTeam)
+
 보안이 필요하지 않은 자료는 [Sigfox Wiki repository](https://github.com/hsSjIoT/SigfoxWiKi) 에 저장할 수 있다.
 
 ### 자료 upload
