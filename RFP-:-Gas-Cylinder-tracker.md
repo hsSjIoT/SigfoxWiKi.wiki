@@ -19,14 +19,14 @@
 |__Total__    |__3M__           |__8M__              |	
 		
 ## 1-4. 기술 요구사항		
-  1) Key functions	
+### 1) Key functions	
 
 
-  2) Sigfox RC		
+### 2) Sigfox RC		
     . RC1 (아프리카 - 나이지리아)		
     . 배터리 수명 : 5년		
     → Max. TX 2/day 및 움직임 감지시 동작 조건		
-  3) 기구 사양		
+### 3) 기구 사양		
     (1) 형상, 사이즈 및 부착 방법 논의 중(TBD)		
     (2) ATEX 인증 획득 Class1 / Division2		
     (3) 방수방진 IP67		
