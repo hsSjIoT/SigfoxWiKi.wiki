@@ -27,6 +27,7 @@
 |3|O|O|O|O|O|O|10||
 
 ※ 최초, (1) Sigfox + WiFi + Acc 또는 (2) Sigfox + BLE + Acc 이었음.
+
 ### 2) Sigfox RC		
 * RC1 (아프리카 - 나이지리아)		
 * 배터리 수명 : 5년		
@@ -35,6 +36,7 @@
     (1) 형상, 사이즈 및 부착 방법 논의 중(TBD)		
     (2) ATEX 인증 획득 Class1 / Division2		
     (3) 방수방진 IP67	
+
 [ATEX class 1,division2](https://github.com/hsSjIoT/SigfoxWiKi/blob/master/atex_class1_div2.PNG)	
     (4) 위치 정확도 10/100m in Cities, 100/500m in rural		
     (5) Temper proof		
