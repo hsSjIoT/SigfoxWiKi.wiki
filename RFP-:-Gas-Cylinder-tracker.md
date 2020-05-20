@@ -37,10 +37,10 @@
 2. ATEX 인증 획득 Class1 / Division2		
 3. 방수방진 IP67	
 
-[ATEX class 1,division2](https://github.com/hsSjIoT/SigfoxWiKi/blob/master/atex_class1_div2.PNG)	
+![ATEX class 1,division2](https://github.com/hsSjIoT/SigfoxWiKi/blob/master/atex_class1_div2.PNG)	
 
 4. 위치 정확도 10/100m in Cities, 100/500m in rural		
 5. Temper proof		
 		
 ## 1-6. 장착 대상 Asset (Gas cylinder)	
-[Gas cylinder](https://github.com/hsSjIoT/SigfoxWiKi/blob/master/gasCylinder.PNG)
+![Gas cylinder](https://github.com/hsSjIoT/SigfoxWiKi/blob/master/gasCylinder.PNG)
