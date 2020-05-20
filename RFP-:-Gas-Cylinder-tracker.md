@@ -23,7 +23,14 @@
     (1) Sigfox + Wi-Fi		. 
     (2) Sigfox + BLE		
     → BLE를 이용할 경우, 사용자 스마트폰을 이용해야 한다는 제약 조건이 있음		
-    → Wi-Fi, BLE 적용 디바이스의 공급가 및 IET10 POC 참조하여 결정 예정		
+    → Wi-Fi, BLE 적용 디바이스의 공급가 및 IET10 POC 참조하여 결정 예정	
+
+#	Sigfox	BLE	WiFi	NFC	Accelerometer	GPS	"요청 가격
+(usd)"
+1	O	O		O	O		6
+2	O	O	O	O	O		8
+3	O	O	O	O	O	O	10
+	
   2) Sigfox RC		
     . RC1 (아프리카 - 나이지리아)		
     . 배터리 수명 : 5년		
