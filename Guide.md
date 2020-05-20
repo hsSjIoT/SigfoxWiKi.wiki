@@ -10,3 +10,5 @@
 ### 자료 upload
 [git](https://git-scm.com/downloads)를 이용하여 로컬 repository와 동기화 하여 사용하거나 단순히 파일 업로드를 위해서는 upload files button을 선택한 뒤 파일을 drag and drop 한다.
 ![Upload files](https://github.com/hsSjIoT/SigfoxWiKi/blob/master/git_upload.png)
+
+## WiKi 문서 작성
