@@ -43,3 +43,4 @@
 5. Temper proof		
 		
 ## 1-6. 장착 대상 Asset (Gas cylinder)	
+[Gas cylinder](https://github.com/hsSjIoT/SigfoxWiKi/blob/master/gasCylinder.PNG)
