@@ -11,7 +11,7 @@
 * Gas cylinder 의 Supply chain 관리 및 도난 방지		
 		
 ## 1-3. FCST		
-|__ Project__|__FCST per year__|__FCST per project__|
+|__Project__|__FCST per year__|__FCST per project__|
 |-------------|-----------------|--------------------|
 |PJT1         |1M               |5M                  |
 |PJT2         |1M               |1M                  |
@@ -25,6 +25,7 @@
 |1|O|O||O|O||6||
 |2|O|O|O|O|O||8||
 |3|O|O|O|O|O|O|10||
+
 ※ 최초, (1) Sigfox + WiFi + Acc 또는 (2) Sigfox + BLE + Acc 이었음.
 ### 2) Sigfox RC		
 * RC1 (아프리카 - 나이지리아)		
